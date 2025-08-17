@@ -1,0 +1,82 @@
+/nickname - done
+/purge - done
+/slowmode - done
+/ping - done
+react to channel: suggestions with like and dislike - done
+Get roles from buttons - done
+Counting minigame - done
+Temp Voice Channels - done
+Leveling System - done
+/level - done
+
+
+leveling math
+
+
+User lv: 0
+Exp needed: 50
+(obtained 50 exp)
+User lv: 1
+Exp needed: lv*50 = 50
+(obtained 50 exp)
+User lv: 2
+Exp needed: lv*50 = 100
+(obtained 100 exp) 
+User lv: 3
+Exp needed: lv*50 = 150
+(obtained 150 exp)
+User lv: 4
+Exp needed: lv*50 = 200
+
+cd: 5 seconds
+min: 5 exp - whatever chars
+minmax: 5-25: charscount/10 + 1 exp each
+max: 25 exp - 100 chars
+xp boosts: soon... (economy)
+
+
+relative counting of xp
+
+if I have 100 chars, that's 20 exp
+5 chars = 1 exp
+so 1 char for 5 exp (min), then every 10 char on top of that is +1 exp
+
+delay:
+message.createdTimestamp - the message was created (big)(er)
+user.lastMessageTimestamp - the last message was created (smoll)
+if message.createdTimestamp > user.lastMessageTimestamp+5
+
+boosters:
+1.5X
+2X
+3X
+5X
+
+every lv up makes lv*150 economy money
+lv1 = 150 economy money
+lv 2 = 300
+lv 3 = 450
+lv 4 = 600
+lv 5 = 750
+lv 6 = 900
+lv 7  = 1050
+lv 8 = 1200
+lv 9 = 1350
+lv 10 = 1500
+etc...
+
+economy money config.json currency,
+economy data user_data.json
+
+To do:
+---------------------------------------------------- ECONOMY --------------------------------------------------------
+------------------------------------------------ Levelling Roles -----------------------------------------------------
+levelling roles is done, role for Lv 1, 5, 10, 15, 20
+
+Todo:
+ECONOMY ! Can be considered done, as it is Zusz's work now.
+Lockdown command !! DONE
+
+Todo:
+Implement a patch to the part where if any user's message is deleted and is over around 1900 chars, it can crash the bot.
+DONE
