@@ -4,8 +4,8 @@ const { token, guild_id, devs, createVoice_id, log_channel } = require('./config
 let { count } = require('./config.json');
 var convertible;
 var personalChannel;
-const adminChannels = ["1292876388654911600","1292876409068584980","1309176211037225071","1283472963861086282","1286003241888387154","1276851502345883729", "1276851313774428233", "1276855860236386368", "1276900339651711016", "1368947381445464211", "1370122883048931488", "1368911881745465426"]
-//first is log, second is private chat, third is komoly matek, fourth is szig imon, fifth is szig imon igénylés, sixth is archive channel 1 (rangok kérése), seventh is bejelentések, eight is yt-promo, ninth is Zusz művek, tenth is spam-for-Laci, eleventh is totally_legal_stuff, Twelveth is spam (not admin but locked cosntantly)
+const adminChannels = ["1292876388654911600","1292876409068584980","1309176211037225071","1283472963861086282","1286003241888387154","1276851502345883729", "1276851313774428233", "1276855860236386368", "1276900339651711016", "1368947381445464211", "1370122883048931488", "1368911881745465426", "1276851214260113438"]
+//first is log, second is private chat, third is komoly matek, fourth is szig imon, fifth is szig imon igénylés, sixth is archive channel 1 (rangok kérése), seventh is bejelentések, eight is yt-promo, ninth is Zusz művek, tenth is spam-for-Laci, eleventh is totally_legal_stuff, Twelveth is spam (not admin but locked cosntantly), thirteenth is archive channel 2 (7th grade chat)
 
 const client = new Client({
     intents: [
